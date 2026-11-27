@@ -10,6 +10,6 @@ smart_borders on
 focus_follows_mouse off
 font pango:sans Bold 10
 default_border normal
-tiling_drag modifier titlebar
+tiling_drag modifier
 
 include $HOME/.config/i3/config.d/*
